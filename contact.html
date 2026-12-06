@@ -6,6 +6,10 @@
 <meta name="description" content="Chœur Vocalys – Bourg-la-Reine / Sceaux">
 <title>Contact – Vocalys</title>
 <link rel="stylesheet" href="style.css">
+<style>
+.mail-obf{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.mail-sign{display:inline-block;margin-right:.4em;color:var(--accent-dark,#315b5c);font-size:1.05em}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +36,7 @@
 <div class="text">
 <h2>Nous écrire</h2>
 <p class="text">Pour toute question concernant Vocalys, les concerts ou le fonctionnement du chœur, contactez le conservatoire.</p>
-<p class="text">Pour rejoindre le chœur ou pour tout renseignement sur les inscriptions, vous pouvez <a href="mailto:emmanuele.dubost@valleesud.fr">écrire à notre cheffe de chœur, Emmanuele Dubost-Bicalho</a>.</p></div>
+<p class="text">Pour rejoindre le chœur ou pour tout renseignement sur les inscriptions, vous pouvez <a class="mail-obf" href="#" data-u="emmanuele.dubost" data-d="valleesud.fr"><span class="mail-sign" aria-hidden="true">✉</span>écrire à notre cheffe de chœur, Emmanuele Dubost-Bicalho</a>.<noscript> (Pour voir l’adresse, activez JavaScript dans votre navigateur.)</noscript></p></div>
 <div class="text"><h3>Chœur Vocalys</h3><p>Conservatoire à Rayonnement Départemental<br>Bourg-la-Reine / Sceaux</p><p><a class="button button-light" href="mailto:contact@choeurvocalys.fr">Nous contacter</a></p></div>
 </div>
 </section>
@@ -54,5 +58,11 @@
 <script>
 const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');
 toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open);});
+</script>
+<script>
+document.querySelectorAll('a.mail-obf').forEach(function(a){
+  a.href='mailto:'+a.dataset.u+'@'+a.dataset.d;
+  a.title='Écrire un message';
+});
 </script>
 </body></html>
