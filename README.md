@@ -2,7 +2,7 @@
 
 Pages créées :
 - index.html — Accueil
-- Cheffe de chœur.html — Chef de chœur
+- chef-de-choeur.html — Cheffe de chœur
 - pianiste.html — Pianiste
 - concerts.html — Concerts
 - choristes.html — Espace choristes
